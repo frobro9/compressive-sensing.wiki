@@ -6,7 +6,7 @@ To start working on this repository, a developer would need to clone the remote 
 The way this is done:
 Open a directory where you would like this project to be cloned. For example: home/user/git-projects/
 
-Command: 
+**Command: **
 * git clone https://github.com/ryanfrohar/compressive-sensing.git
 
 This will clone the repository into the directory under a folder /home/user/git-projects/compressive-sensing
@@ -15,7 +15,7 @@ This will clone the repository into the directory under a folder /home/user/git-
 
 The workflow goes as follows: The master branch should never be modified directly. A developer will clone the repository and create a development branch. All changes will be done in their respective branch. Once a requirement is achieved, the development branch will get passed through a code review and pushed back into the master branch. Name your branch based on its requirement.
 
-Command:
+**Command:**
 * git pull
 * git checkout -b name_of_new_branch
 * git push --set-upstream origin name_of_new_branch
