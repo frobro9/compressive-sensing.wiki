@@ -18,7 +18,7 @@ Command:
 * Pushing changes to Development Branch
 
 Push changes early and often.
-Command:
+> Command:
 * always use "git status" to verify what's happening
 * git add specific-files-you'd-like-to-add
 * git rm specific-files-you'd-like-to-remove
