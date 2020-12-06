@@ -1,4 +1,6 @@
-# Welcome to the compressive-sensing wiki!Please follow the workflow below.
+# Welcome to the compressive-sensing wiki!
+
+Please follow the workflow below.
 
 ## Cloning the repository:
 
