@@ -12,6 +12,7 @@ This will clone the repository into the directory under a folder /home/user/git-
 **Creating a Development Branch**
 
 The workflow goes as follows: The master branch should never be modified directly. A developer will clone the repository and create a development branch. All changes will be done in their respective branch. Once a requirement is achieved, the development branch will get passed through a code review and pushed back into the master branch after Jenkins has ran sanity/unit tests on it. Name your branch based on its requirement.
+
 Command:
 * git pull
 * git checkout -b name_of_new_branch
