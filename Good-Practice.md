@@ -5,7 +5,7 @@ Welcome to the compressive-sensing wiki!Please follow the workflow below.
 To start working on this repository, a developer would need to clone the remote repository onto their machine.
 The way this is done:
 Open a directory where you would like this project to be cloned. For example: home/user/git-projects/
-Command: git clone https://github.com/ryanfrohar/compressive-sensing.git
+* Command: git clone https://github.com/ryanfrohar/compressive-sensing.git
 This will clone the repository into the directory under a folder /home/user/git-projects/compressive-sensing
 
 **Creating a Development Branch**
