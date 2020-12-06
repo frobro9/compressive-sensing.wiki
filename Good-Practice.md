@@ -6,7 +6,7 @@ To start working on this repository, a developer would need to clone the remote 
 The way this is done:
 Open a directory where you would like this project to be cloned. For example: home/user/git-projects/
 
-**Command: **
+**Command**
 
 * git clone https://github.com/ryanfrohar/compressive-sensing.git
 
