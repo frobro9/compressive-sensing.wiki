@@ -1,6 +1,6 @@
-Welcome to the compressive-sensing wiki!Please follow the workflow below.
+# Welcome to the compressive-sensing wiki!Please follow the workflow below.
 
-# Cloning the repository:
+## Cloning the repository:
 
 To start working on this repository, a developer would need to clone the remote repository onto their machine.
 The way this is done:
@@ -12,7 +12,7 @@ Open a directory where you would like this project to be cloned. For example: ho
 
 This will clone the repository into the directory under a folder /home/user/git-projects/compressive-sensing
 
-# Creating a Development Branch
+## Creating a Development Branch
 
 The workflow goes as follows: The master branch should never be modified directly. A developer will clone the repository and create a development branch. All changes will be done in their respective branch. Once a requirement is achieved, the development branch will get passed through a code review and pushed back into the master branch. Name your branch based on its requirement.
 
@@ -22,7 +22,7 @@ The workflow goes as follows: The master branch should never be modified directl
 * git push --set-upstream origin name_of_new_branch
 * Pushing changes to Development Branch
 
-# Push changes early and often.
+## Push changes early and often.
 
 ### Command:
 * always use "git status" to verify what's happening
