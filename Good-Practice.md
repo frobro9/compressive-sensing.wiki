@@ -7,6 +7,7 @@ The way this is done:
 Open a directory where you would like this project to be cloned. For example: home/user/git-projects/
 
 **Command: **
+
 * git clone https://github.com/ryanfrohar/compressive-sensing.git
 
 This will clone the repository into the directory under a folder /home/user/git-projects/compressive-sensing
@@ -23,7 +24,7 @@ The workflow goes as follows: The master branch should never be modified directl
 
 Push changes early and often.
 
-Command:
+**Command:**
 * always use "git status" to verify what's happening
 * git add specific-files-you'd-like-to-add
 * git rm specific-files-you'd-like-to-remove
