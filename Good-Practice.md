@@ -23,7 +23,9 @@ The workflow goes as follows: The master branch should never be modified directl
 * git checkout -b name_of_new_branch
 * git push --set-upstream origin name_of_new_branch
 
-## Pushing changes to Development Branch. Push changes early and often.
+## Pushing changes to Development Branch
+
+* Push changes early and often.
 
 ### Command:
 * always use "git status" to verify what's happening
